@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deepshikha</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">📖</span>
+      <div class="brand-text">
+        <h1>Deepshikha</h1>
+        <p>English Literature · German · PhD · Your Study Space</p>
+      </div>
+    </div>
+    <nav class="tabs" id="main-tabs">
+      <button class="tab active" data-tab="home">Home</button>
+      <button class="tab" data-tab="ma">MA Lit</button>
+      <button class="tab" data-tab="german">German</button>
+      <button class="tab" data-tab="phd">PhD Prep</button>
+      <button class="tab" data-tab="quizzes">Quizzes</button>
+      <button class="tab" data-tab="calendar">Calendar</button>
+    </nav>
+  </header>
+
+  <main class="content">
+    <!-- HOME -->
+    <section id="home" class="tab-page active">
+      <div class="hero-card">
+        <h2>Welcome, Deepshikha</h2>
+        <p>
+          A single space for your MA readings, German practice, PhD prep, and application tracking.
+          All data is stored locally in your browser (no servers).
+        </p>
+      </div>
+      <div class="grid">
+        <div class="nav-card" data-jump="ma">
+          <div class="icon">📚</div>
+          <h3>MA English Literature</h3>
+          <p>Paper-wise PYQs, books, and lecture playlists.</p>
+        </div>
+        <div class="nav-card" data-jump="german">
+          <div class="icon">🇩🇪</div>
+          <h3>German Learning</h3>
+          <p>Playlists, vocab and auto-saved notes.</p>
+        </div>
+        <div class="nav-card" data-jump="phd">
+          <div class="icon">🎓</div>
+          <h3>PhD Proposal & Applications</h3>
+          <p>Reading list, drafts, and application tracker.</p>
+        </div>
+        <div class="nav-card" data-jump="quizzes">
+          <div class="icon">📝</div>
+          <h3>Practice Quizzes</h3>
+          <p>Literary theory, postcolonial, British lit, cultural studies.</p>
+        </div>
+        <div class="nav-card" data-jump="calendar">
+          <div class="icon">📅</div>
+          <h3>Deadlines & Schedule</h3>
+          <p>Track exams, applications, and reading goals.</p>
+        </div>
+        <div class="nav-card" data-jump="phd">
+          <div class="icon">📚</div>
+          <h3>Zotero / OneDrive</h3>
+          <p>Embed your libraries and folders for quick access.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- MA LIT -->
+    <section id="ma" class="tab-page">
+      <h2>MA English Literature</h2>
+      <div class="two-col">
+        <div>
+          <h3>Video Playlists</h3>
+          <div class="pill-row" id="ma-playlist-tabs">
+            <button class="pill active" data-target="ma-british">British</button>
+            <button class="pill" data-target="ma-theory">Theory</button>
+            <button class="pill" data-target="ma-postcolonial">Postcolonial</button>
+            <button class="pill" data-target="ma-cultural">Cultural Studies</button>
+            <button class="pill" data-target="ma-american">American</button>
+          </div>
+          <div class="embed-card">
+            <div class="embed-panel active" id="ma-british">
+              <p class="placeholder">Paste a British lit YouTube playlist iframe here.</p>
+            </div>
+            <div class="embed-panel" id="ma-theory">
+              <p class="placeholder">Paste a literary theory playlist iframe here.</p>
+            </div>
+            <div class="embed-panel" id="ma-postcolonial">
+              <p class="placeholder">Paste a postcolonial playlist iframe here.</p>
+            </div>
+            <div class="embed-panel" id="ma-cultural">
+              <p class="placeholder">Paste a cultural studies playlist iframe here.</p>
+            </div>
+            <div class="embed-panel" id="ma-american">
+              <p class="placeholder">Paste an American lit playlist iframe here.</p>
+            </div>
+          </div>
+        </div>
+        <div>
+          <h3>PYQs & Books</h3>
+          <details class="accordion" open>
+            <summary>Paper 1 – British Literature</summary>
+            <ul class="link-list">
+              <li><a href="#" target="_blank">PYQ 2024</a></li>
+              <li><a href="#" target="_blank">PYQ 2023</a></li>
+              <li><a href="#" target="_blank">PYQ 2022</a></li>
+            </ul>
+          </details>
+          <details class="accordion">
+            <summary>Paper 2 – Literary Theory</summary>
+            <ul class="link-list">
+              <li><a href="#" target="_blank">PYQ 2024</a></li>
+              <li><a href="#" target="_blank">PYQ 2023</a></li>
+            </ul>
+          </details>
+          <details class="accordion">
+            <summary>Google Drive / OneDrive Books Folder</summary>
+            <div class="embed-card small">
+              <p class="placeholder small">
+                Paste your Drive/OneDrive embed iframe here so you can browse all MA books.
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- GERMAN -->
+    <section id="german" class="tab-page">
+      <h2>German Learning</h2>
+      <div class="two-col">
+        <div>
+          <h3>Playlists</h3>
+          <div class="pill-row" id="de-playlist-tabs">
+            <button class="pill active" data-target="de-a1">A1 Basics</button>
+            <button class="pill" data-target="de-a2">A2 Grammar</button>
+            <button class="pill" data-target="de-vocab">Vocabulary</button>
+            <button class="pill" data-target="de-listen">Listening</button>
+            <button class="pill" data-target="de-goethe">Goethe Prep</button>
+          </div>
+          <div class="embed-card">
+            <div class="embed-panel active" id="de-a1">
+              <p class="placeholder">Paste your A1 YouTube playlist iframe here.</p>
+            </div>
+            <div class="embed-panel" id="de-a2">
+              <p class="placeholder">Paste your A2 grammar playlist iframe here.</p>
+            </div>
+            <div class="embed-panel" id="de-vocab">
+              <p class="placeholder">Paste your vocab playlist iframe here.</p>
+            </div>
+            <div class="embed-panel" id="de-listen">
+              <p class="placeholder">Paste your listening playlist iframe here.</p>
+            </div>
+            <div class="embed-panel" id="de-goethe">
+              <p class="placeholder">Paste your Goethe exam playlist iframe here.</p>
+            </div>
+          </div>
+        </div>
+        <div>
+          <h3>Notes (auto-saved)</h3>
+          <div class="notes-grid" id="de-notes">
+            <article class="note-card" data-key="de_week1">
+              <h4>Week 1 – Greetings & Intro</h4>
+              <textarea placeholder="Write notes…"></textarea>
+            </article>
+            <article class="note-card" data-key="de_week2">
+              <h4>Week 2 – Nouns & Articles</h4>
+              <textarea placeholder="der / die / das…"></textarea>
+            </article>
+            <article class="note-card" data-key="de_week3">
+              <h4>Week 3 – Verb Conjugation</h4>
+              <textarea placeholder="sein, haben, werden…"></textarea>
+            </article>
+            <article class="note-card" data-key="de_week4">
+              <h4>Week 4 – Cases</h4>
+              <textarea placeholder="Nominativ, Akkusativ, Dativ…"></textarea>
+            </article>
+            <article class="note-card" data-key="de_vocab">
+              <h4>Vocabulary List</h4>
+              <textarea placeholder="Neue Wörter…"></textarea>
+            </article>
+            <article class="note-card" data-key="de_goethe">
+              <h4>Goethe Exam Tips</h4>
+              <textarea placeholder="Important exam strategies…"></textarea>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PHD PREP -->
+    <section id="phd" class="tab-page">
+      <h2>PhD Proposal & Applications</h2>
+      <div class="stack">
+        <section class="card">
+          <h3>Application Tracker</h3>
+          <div class="form-row">
+            <input id="app-uni" type="text" placeholder="University" />
+            <input id="app-country" type="text" placeholder="Country" />
+            <input id="app-sup" type="text" placeholder="Supervisor" />
+          </div>
+          <div class="form-row">
+            <input id="app-deadline" type="date" />
+            <select id="app-status">
+              <option value="pending">Pending</option>
+              <option value="applied">Applied</option>
+              <option value="shortlisted">Shortlisted</option>
+              <option value="rejected">Rejected</option>
+            </select>
+            <button class="primary" id="app-add">Add</button>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>University</th>
+                  <th>Country</th>
+                  <th>Supervisor</th>
+                  <th>Deadline</th>
+                  <th>Status</th>
+                  <th></th>
+                </tr>
+              </thead>
+              <tbody id="app-table"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="card">
+          <h3>Proposal Drafts</h3>
+          <div class="drafts-grid">
+            <article class="draft-card">
+              <h4>Draft 1 – Initial Proposal</h4>
+              <p>Research question and broad rationale.</p>
+              <a href="#" target="_blank">Open Google Doc</a>
+            </article>
+            <article class="draft-card">
+              <h4>Draft 2 – Revised Version</h4>
+              <p>Supervisor feedback incorporated, framework clarified.</p>
+              <a href="#" target="_blank">Open Google Doc</a>
+            </article>
+            <article class="draft-card">
+              <h4>Draft 3 – Literature Review</h4>
+              <p>Full literature review chapter draft.</p>
+              <a href="#" target="_blank">Open Google Doc</a>
+            </article>
+            <article class="draft-card">
+              <h4>Final Draft</h4>
+              <p>Submission-ready proposal.</p>
+              <a href="#" target="_blank">Open Google Doc</a>
+            </article>
+          </div>
+        </section>
+
+        <section class="card">
+          <h3>PhD Reading Library (Drive / Zotero)</h3>
+          <p class="hint">Use one or both embeds below.</p>
+          <div class="embed-card">
+            <p class="placeholder small">
+              Paste a Google Drive / OneDrive folder iframe here for all PhD readings.
+            </p>
+          </div>
+          <div class="embed-card">
+            <p class="placeholder small">
+              Paste your Zotero public library embed or RSS/reading list iframe here.
+            </p>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- QUIZZES -->
+    <section id="quizzes" class="tab-page">
+      <h2>Practice Quizzes</h2>
+      <div class="pill-row" id="quiz-tabs">
+        <button class="pill active" data-quiz="theory">Literary Theory</button>
+        <button class="pill" data-quiz="postcolonial">Postcolonial</button>
+        <button class="pill" data-quiz="british">British Lit</button>
+        <button class="pill" data-quiz="cultural">Cultural Studies</button>
+      </div>
+      <section class="card" id="quiz-box">
+        <!-- populated by JS -->
+      </section>
+    </section>
+
+    <!-- CALENDAR / DEADLINES -->
+    <section id="calendar" class="tab-page">
+      <h2>Deadlines & Schedule</h2>
+      <section class="card">
+        <h3>Google Calendar (optional)</h3>
+        <p class="hint">
+          In Google Calendar &gt; Settings &gt; Your calendar &gt; Integrate calendar, copy the iframe embed code and paste it below.
+        </p>
+        <div class="embed-card">
+          <p class="placeholder small">
+            Paste your Google Calendar iframe here.
+          </p>
+        </div>
+      </section>
+      <section class="card">
+        <h3>Deadline Tracker</h3>
+        <div class="form-row">
+          <input id="dl-title" type="text" placeholder="e.g. JNU PhD deadline" />
+          <select id="dl-type">
+            <option>PhD Application</option>
+            <option>Exam</option>
+            <option>Assignment</option>
+            <option>German Test</option>
+            <option>Reading Goal</option>
+            <option>Other</option>
+          </select>
+          <input id="dl-date" type="date" />
+          <button class="primary" id="dl-add">Add</button>
+        </div>
+        <div class="deadline-grid" id="dl-list"></div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Deepshikha · Single-page study space · Data stored locally in this browser.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
